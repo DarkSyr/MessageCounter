@@ -5,7 +5,7 @@ import { replyError } from '../util/reply-error.js'
 
 
 export const data = new SlashCommandBuilder()
-    .setName('sent-messages')
+    .setName('mcnt')
     .setDescription('Manage sent messages or get information about them')
     .addSubcommandGroup(group => group
         .setName('manage')
