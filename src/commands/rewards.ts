@@ -5,7 +5,7 @@ import { RewardMap } from '../types/database.js'
 import { replyError } from '../util/reply-error.js'
 
 export const data = new SlashCommandBuilder()
-    .setName('rewards')
+    .setName('rw')
     .setDescription('Manage rewards or get information about them')
     .addSubcommandGroup(group => group
         .setName('manage')
